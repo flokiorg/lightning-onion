@@ -5,7 +5,7 @@
 ### Changed
 
 - Updates `go-flokicoin` to v0.26.4, taking the latest Flokicoin library. (#8)
-- Builds with Go 1.26.12, up from 1.26.8.
+- Builds with Go 1.26.12, up from 1.26.8. (#9)
 
 ## [1.0.4]
 
